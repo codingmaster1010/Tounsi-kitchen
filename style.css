@@ -1,0 +1,159 @@
+.navbar{
+    background-color: #f5ebdd;
+    padding:15px 0;
+}
+.navbar-brand{
+color:#873F25;
+font-size:26px;
+font-weight:bold;
+}
+.nav-link{
+    color:#493326;
+    font-size:16px;
+    margin-left:15px;
+}
+.nav-link:hover{
+    color:#873F25;
+}
+.categories{
+    padding:60px 0;
+    background-color:#FFFaF2;
+    margin-buttom:35PX;
+}
+.categories .card {
+    border: none;
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    background-color: #f5ebdd;
+}
+.categories.card:hover{
+    transform:translateY(-5px);
+}
+
+.recipes {
+    background-color: #f5ebdd;
+    padding: 60px 0;
+}
+
+.recipes h2 {
+    text-align: center;
+    color: #873F25;
+    margin-bottom: 40px;
+}
+
+.recipes .card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.recipes .card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.recipes .card-title {
+    color: #873F25;
+    font-weight: bold;
+}
+
+.recipes .btn {
+    background-color: #873F25;
+    border: none;
+}
+.footer{
+    background-color: #493326;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+.footer h3{
+    color:#f5ebdd;
+    margin-bottom:15px;
+}
+.footer-links{
+    margin:20px 0px;
+}
+.footer-links a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+}
+.footer-links a:hover{
+    color:#d9a66f;
+}
+.footer .copyright{
+    font-size:14px;
+    margin-bottom:0;
+}
+/* Page Couscous */
+
+.recipe-details {
+    background-color: #fffaf2;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.recipe-details h2 {
+    color: #873F25;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.recipe-details ul li,
+.recipe-details ol li {
+    color: #493326;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.recipe-image {
+    width: 100%;
+    max-width: 650px;
+    border-radius: 20px;
+}
+.recipe-details .card {
+    background-color: #f5ebdd;
+    border: none;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.recipe-details .card h5 {
+    color: #873F25;
+    font-weight: bold;
+}
+
+.recipe-details .card p {
+    color: #493326;
+    font-size: 18px;
+    margin-bottom: 0;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.category-card {
+    cursor: pointer;
+    transition: 0.3s;
+    min-height: 150px;
+    justify-content: center;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    background-color: #873F25;
+    color: white;
+}
